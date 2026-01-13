@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sowjanya S | Portfolio</title>
+  <meta name="description" content="Sowjanya S - Portfolio showcasing skills, projects, certificates and contact details." />
+  <meta name="keywords" content="Portfolio, Web Developer, HTML, CSS, JavaScript" />
+  <meta name="author" content="Sowjanya S" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a href="#home" class="logo">Sowjanya S</a>
+      <nav class="nav" id="nav">
+        <a class="nav-link active" href="#story">Story</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#certificates">Certificates</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left reveal">
+        <p class="pill">👩‍💻 Frontend Developer</p>
+        <h1>Hi, I'm <span>Sowjanya</span></h1>
+        <h2 class="typing-line">
+          I’m a <span id="typedText"></span><span class="caret">|</span>
+        </h2>
+        <p class="hero-desc">
+          I build modern responsive websites and interactive UI using <b>HTML, CSS, JavaScript</b>.
+          I enjoy solving problems and improving user experience.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn solid">View Projects</a>
+          <a href="#contact" class="btn ghost">Contact Me</a>
+        </div>
+        <div class="hero-social">
+          <a href="resume.pdf" download class="btn">
+            <i class="fa-solid fa-file-arrow-down"></i> Resume
+          </a>
+          <a class="icon-btn" href="https://www.linkedin.com/in/sowjanya-s-87a8b6331/" target="_blank" title="LinkedIn">
+  <i class="fa-brands fa-linkedin-in"></i>
+</a>
+<a class="icon-btn" href="https://github.com/codebysowjanya" target="_blank" title="GitHub">
+  <i class="fa-brands fa-github"></i>
+</a>
+        </div>
+        <div class="quick-cards">
+          <div class="qcard">
+            <h3>10+</h3>
+            <p>Projects</p>
+          </div>
+          <div class="qcard">
+            <h3>5+</h3>
+            <p>Certs</p>
+          </div>
+          <div class="qcard">
+            <h3>2026</h3>
+            <p>Ready</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right reveal">
+        <div class="photo-card">
+          <img src="profile.jpeg" alt="Sowjanya photo" />
+        </div>
+        <div class="floating-card">
+          <i class="fa-solid fa-star"></i>
+          <div>
+            <h4>Available for Internship</h4>
+            <p>Actively looking for opportunities</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="story" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>My Story</h2>
+        <p>I love creating usable interfaces backed by clear logic.</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-card reveal">
+          <h3>About Me</h3>
+          <p>
+            I focus on creating simple, usable interfaces backed by clear logic.
+            I enjoy Web development, automation, and turning ideas into practical digital solutions.
+          </p>
+        </div>
+        <div class="story-card reveal">
+          <h3>What I do best</h3>
+          <ul class="list">
+            <li>✅ Responsive UI design</li>
+            <li>✅ JavaScript DOM projects</li>
+            <li>✅ Clean layouts & typography</li>
+            <li>✅ Certificate & project showcase</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="skills" class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Skills</h2>
+        <p>My technical strengths</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Development</h3>
+          <div class="skill">
+            <div class="skill-top"><span>HTML</span><span>95%</span></div>
+            <div class="bar"><span style="width:95%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span>CSS</span><span>90%</span></div>
+            <div class="bar"><span style="width:90%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span>JavaScript</span><span>85%</span></div>
+            <div class="bar"><span style="width:85%"></span></div>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Tools</h3>
+          <div class="chips">
+            <span class="chip">GitHub</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">Bootstrap</span>
+            <span class="chip">Figma</span>
+            <span class="chip">Netlify</span>
+            <span class="chip">Python</span>
+          </div>
+          <div class="note">
+            ⭐ I build modern UI with clean design + interactive features.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="certificates" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Certifications</h2>
+        <p>Click any certificate to preview</p>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card reveal" data-img="cert1.jpg">
+          <img src="cert1.jpg" alt="HP Life certificate">
+          <h3>HP Life</h3>
+          <p>Issued by NxtWave</p>
+        </div>
+        <div class="cert-card reveal" data-img="cert2.jpg">
+          <img src="cert2.jpg" alt="Infosys certificate">
+          <h3>Infosys Springboard</h3>
+          <p>Issued by NxtWave</p>
+        </div>
+        <div class="cert-card reveal" data-img="cert3.jpg">
+          <img src="cert3.jpg" alt="MongoDB certificate">
+          <h3>MongoDB Certificate</h3>
+          <p>Issued by NxtWave</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Projects</h2>
+        <p>My best frontend projects</p>
+      </div>
+      <div class="projects-grid">
+        <div class="p-card reveal">
+          <div class="p-top">
+            <h3>Calculator</h3>
+            <span class="p-tag">JavaScript</span>
+          </div>
+          <p>A calculator tool to perform basic and advanced mathematical calculations.</p>
+          <div class="p-badges">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="p-actions">
+            <a href="https://github.com/codebysowjanya/calculator-.git" target="_blank" class="p-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <div class="p-card reveal">
+          <div class="p-top">
+            <h3>To-Do List App</h3>
+            <span class="p-tag">JavaScript</span>
+          </div>
+          <p>Task manager to plan, organize and track tasks with smooth UI.</p>
+          <div class="p-badges">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="p-actions">
+            <a href="https://github.com/codebysowjanya/to-do-list.git" target="_blank" class="p-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <div class="p-card reveal">
+          <div class="p-top">
+            <h3>E-commerce Website</h3>
+            <span class="p-tag">UI Design</span>
+          </div>
+          <p>Browse products, add to cart and purchase securely using an online platform.</p>
+          <div class="p-badges">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="p-actions">
+            <a href="https://github.com/codebysowjanya/ShadowFox/tree/156ec2a4ba9812d7d146cac305fbf2fbd45c4775/Project2" target="_blank" class="p-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Contact Me</h2>
+        <p>Let’s connect and build something awesome ✨</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="c-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>ssowjanya433@gmail.com</p>
+            </div>
+          </div>
+          <div class="c-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 76958 40397</p>
+            </div>
+          </div>
+          <div class="c-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Location</h4>
+              <p>India</p>
+            </div>
+          </div>
+        </div>
+        <form class="form reveal" id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn solid">Send Message</button>
+          <p class="msg" id="msg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sowjanya S • All Rights Reserved</p>
+    </div>
+  </footer>
+  <button class="backtop" id="backTop">↑</button>
+<div class="modal" id="modal">
+  <button class="modal-close" id="closeModal" aria-label="Close">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <div class="modal-inner">
+    <img id="modalImg" src="" alt="Certificate Full View">
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
